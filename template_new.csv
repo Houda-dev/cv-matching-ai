@@ -1,0 +1,21 @@
+Statistics,Machine Learning,Deep Learning,R Language,Python Language,NLP,Data Engineering
+statistique,linear regression,neural network,R,python,nip,aws
+modélisation statistique,logistic regression,keras,ggplot,flask,natural language processing,ec2
+probability,K means,theano,shiny,SPSS,topic modeling,amazon redshift
+normal distribution,random forest,face detection,cran,pandas,Ida,s3
+poisson distribution,xgboost,neural networks,dplyr,numpy,named entity recognition,docker
+survival models,svm,convolutional neural network (enn),tidyr,sclkltleam,pos tagging,kubernetes
+hypothesis testing,naive bayes,recurrent neural network(RNN),lubridate,sk learn,wordZvec,sea la
+bayesian inference,pea,object detection,knitr,matplotlib,word embedding,teradata
+factor analysis,decision trees,yolo,,scipy,Isi,google big query
+forecasting,svd,gpu,,bokeh,spacy,aws lambda
+markov chain,ensemble models,cuda,,statsmoc'el,gensim,aws emr
+monte carlo,botaman machine,tensorflow,,,nltk,hive
+,,Istm,,,nmf,hadoop
+,,6an,,,doc2vec,
+,,openev,,,cbow,
+,,,,,bag of words,
+,,,,,skip gram,
+,,,,,bert,
+,,,,,sentiment analysis,
+,,,,,chat bot,
